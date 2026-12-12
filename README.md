@@ -47,7 +47,7 @@ Downloaded from Kaggle (messy, raw data). It is not uploaded here; download it y
 10. **Dashboard:** built the data model, DAX measures, visuals and bookmarks in Power BI.
 
 ## 6. Python Code
-Full script: [`sales_data_analysis.py`](sales_data_analysis.py). Key snippets:
+Full script: [`BMsales_data_analysis.py`](https://github.com/Spidey3332/Blue-Mart-Retail-Analysis/blob/main/BMsales_data_analysis.py). Key snippets:
 
 ```python
 # Cleaning
@@ -98,8 +98,8 @@ Total Customer = DISTINCTCOUNT(Sales[customer_id])
 
 ### Screenshots
 ![Overview](https://github.com/Spidey3332/Blue-Mart-Retail-Analysis/blob/main/Overview.png)
-![Profitability](images/profitability.png)
-![Stores and Cities](images/stores_cities.png)
+![Profitability](https://github.com/Spidey3332/Blue-Mart-Retail-Analysis/blob/main/profitability.png)
+![Stores and Cities](https://github.com/Spidey3332/Blue-Mart-Retail-Analysis/blob/main/Stores%20and%20Cities.png)
 
 ## 8. Key Insights
 - **Headline KPIs:** $73M total sales, $21.1M profit, 28.82% margin, 1,677K units sold, 5,001 customers.
