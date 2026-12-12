@@ -97,7 +97,7 @@ Total Customer = DISTINCTCOUNT(Sales[customer_id])
 **Interactivity:** slicers for Year, Category, City and Channel; Bookmark Navigator for the three views; Reset All bookmark button; custom theme and canvas background.
 
 ### Screenshots
-![Overview](images/overview.png)
+![Overview](https://github.com/Spidey3332/Blue-Mart-Retail-Analysis/blob/main/Overview.png)
 ![Profitability](images/profitability.png)
 ![Stores and Cities](images/stores_cities.png)
 
